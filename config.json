@@ -1,0 +1,8 @@
+{
+  "telegramBotToken": "",
+  "bannedWords": ["спам", "незаконно", "ругательство"],
+  "spamThreshold": 5,
+  "spamTimeWindow": 60000,
+  "persistConversations": false,
+  "conversationsFile": "conversations.json"
+}
